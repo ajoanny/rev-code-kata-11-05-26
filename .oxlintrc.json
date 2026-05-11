@@ -1,0 +1,12 @@
+{
+  "jsPlugins": ["oxlint-plugin-complexity"],
+  "rules": {
+    "complexity/complexity": [
+      "error",
+      {
+        "cyclomatic": 20,
+        "cognitive": 15
+      }
+    ]
+  }
+}
